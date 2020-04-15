@@ -56,7 +56,7 @@ Nurse | 3 | 1 | Healing: Heal the cards directly in front and behind this card b
 Page | 4 | 1 | Support: The card in front of this one has +1 base attack value.
 Shieldbot | 4 | 2 | Support: The first time during the game that this card would be damaged, prevent that damage.
 Shieldmaiden | 4 | 1 | Support: Damage dealt to the card in front of this one is reduced by 1, but not below 1 damage.
-Siren | 3 | 2 | Card order: The card placed by the opposing in the same card placement turn as this card is moved one rank up.
+Siren | 3 | 2 | Card order: The card placed by the opponent in the same card placement turn as this card is moved one rank up.
 Sniper | 1 | 1 | Attack: Deal 1 damage to the rearmost enemy card. This ability triggers in any rank.
 Spearsman | 5 | 3 | None
 Vampire | 4 | 3 | Healing: Heals itself by 1 HP. Only triggers when this card is in rank 1.
