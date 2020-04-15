@@ -52,7 +52,7 @@ Mage | 1 | 0 | Attack: Deals 3 damage to the enemy card in rank 1 and 2 damage t
 Martyr | 3 | 1 | Support: Whenever damage is dealt to the card in front of this one, that damage will be dealt to this card instead.
 Medic | 2 | 1 | Healing: Heal the foremost friendly card that isn't at max HP by 1 HP.
 Ninja | 1 | 8 | None
-Nurse | 3 | 1 | Healing: Heal the cards in front and behind this card by 1 HP.
+Nurse | 3 | 1 | Healing: Heal the cards directly in front and behind this card by 1 HP.
 Page | 4 | 1 | Support: The card in front of this one has +1 base attack value.
 Shieldbot | 4 | 2 | Support: The first time during the game that this card would be damaged, prevent that damage.
 Shieldmaiden | 4 | 1 | Support: Damage dealt to the card in front of this one is reduced by 1, but not below 1 damage.
