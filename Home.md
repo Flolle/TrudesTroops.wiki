@@ -16,6 +16,6 @@ Some goals right now:
 
 # Trude's Troops' gameplay roots
 
-If you've ever played [Kingdom of Loathing](https://www.kingdomofloathing.com/) in the last 10 years, you might be aware of a cool mini-game contained within it called [Alice's Army](https://kol.coldfront.net/thekolwiki/index.php/Alice%27s_Army) which sadly never saw any kind of updates or additions after its initial introduction. It can in some ways be considered ahead of its time, as it contains gameplay elements prominent in games of the [auto battler genre](https://en.wikipedia.org/wiki/Auto_battler).
+If you've played [Kingdom of Loathing](https://www.kingdomofloathing.com/) within the last 10 years, you might be aware of a cool mini-game contained within it called [Alice's Army](https://kol.coldfront.net/thekolwiki/index.php/Alice%27s_Army) which sadly never saw any kind of updates or additions after its initial introduction. It can in some ways be considered ahead of its time, as it contains gameplay elements prominent in games of the [auto battler genre](https://en.wikipedia.org/wiki/Auto_battler).
 
 Trude's Troops is very much based on the base mechanics of Alice's Army, however it does make quite a few changes of its own, the complete removal of all randomness being an obvious one.
