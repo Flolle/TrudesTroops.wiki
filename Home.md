@@ -7,7 +7,7 @@ A word of warning: Development of this game is purely a personal side-project, a
 
 Some goals right now:
 
-- some clear "easy", "medium" and "hard" difficulty settings for the AI player; right now both the genetic and MCTS algorithms seem pretty hard to beat even with just half a second of calculation time
+- make sure the difficulty settings are correctly tuned
 - making sure card balance is OK, maybe add more cards if I come up with good ideas
 - a cleaner CLI
 - a GUI; nothing fancy like the original Alice's Army UI, just something functional that's easier to use than the CLI by making card stats and abilities viewable at all times; probably Swing based, maybe JavaFX
