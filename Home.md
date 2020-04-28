@@ -3,7 +3,7 @@ If you want to read up on the gameplay/rules of Trude's Troops, [check this wiki
 
 # Roadmap
 
-A word of warning: Development of this game is purely a personal side-project, as such don't expect big goals or consistent updates. I work on it when have the time and feel like doing it.
+A word of warning: Development of this game is purely a personal side-project, as such don't expect big goals or consistent updates. I work on it when I have the time and feel like doing it.
 
 Some goals right now:
 
