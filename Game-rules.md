@@ -17,7 +17,7 @@ In more detail, the battle stage consists of turns which consist of phases. The 
 3. Card removal phase: Any cards with an HP value below 1 will be removed. Cards move up in rank to take the place of removed cards as appropriate. If a deck has no more cards, that player loses the game, unless both decks are empty in which case it is a draw.
 4. Healing phase: Cards with healing abilities trigger now.
 
-Additionally, if no cards are removed for 10 turns straight, the rank 1 cards of both players will be removed. This is done to break deadlocks in cases where deck compositions due to healing abilities would otherwise result in infinite games.
+Additionally, if no cards are removed for 10 turns straight, the rank 1 cards of both players will be removed. This is done to break deadlocks in cases where deck compositions due to healing abilities would otherwise result in infinitely long games.
 
 
 # Card list
