@@ -41,7 +41,7 @@ Cannonball | 1 | 0 | Start of battle: At the very beginning of the battle phase 
 Cleric | 2 | 1 | Healing: Heal the rearmost friendly card that isn't at max HP by 1 HP.
 Dervish | 5 | 2 | Attack: Deals 3 damage to both friendly and enemy cards in rank 2.
 Gladiator | 6 | 1 | Attack: When this card is dealt base attack damage, it will return half the attack damage rounded up.
-Guard | 6 | 2 | None
+Guard | 6 | 2 | Support: Damage dealt to this card is reduced by 1, but not below 1 damage.
 Halberder | 4 | 4 | None
 Hammerman | 5 | 0 | Attack: Deals damage to the enemy card in rank 1 equal to half that card's max HP rounded up.
 Horseman | 5 | 2 | Card order: Will move one rank up upon placement.
